@@ -66,7 +66,7 @@ spec:
   entryPoints:
     - web
   routes:
-  - match: Host(`fastapihelloworld.kodatec.com.br`)
+  - match: Host(`fastapihello.kodatec.com.br`)
     kind: Rule
     services:
     - name: fastapi-hello-world-service
